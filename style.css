@@ -1,0 +1,215 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0px;
+    padding: 0px ;
+}
+
+header{
+    width: 100%;
+    height: 50px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.container-1{
+    background-image: url(/images//banner-1.jpg);
+    /* background-image:    ; */
+    width: 100%;
+    margin: 0px auto;
+    height: 900px;
+    background-color: brown;
+}
+
+nav{
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    cursor: pointer;
+}
+
+/* nav::after{
+    color: red;
+} */
+
+#logo{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.nav-p{
+    color: white;
+    font-size: 18px;
+    /* font-weight: bold; */
+    display: flex;
+    padding-left: 15px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    
+    /* padding-top: 20px; */
+}
+
+
+.container-1-btn{
+    width: 100%;
+    height: 100px;
+    /* background-color: black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 53%;
+
+}
+
+
+.container-1-btn button{
+    height: 45PX;
+    width: 170PX;
+    margin: 20PX;
+    color: RED;
+    cursor: pointer;
+}
+
+
+.container-1-btn button:hover{
+    background-color: RED;
+    color: white;
+    font-weight: bold;
+    border: 1PX SOLID RED;
+}
+
+
+.container-2{
+    width: 100%;
+    height: auto;
+    margin: 20px auto;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    /* padding-bottom: 20px; */
+}
+
+
+.container-3{
+    width: 90%;
+    height: auto;
+    /* background-color: green; */
+    display: flex;
+    
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0px auto;
+    
+}
+
+.container-3-p{
+    width: 90%;
+    height: 40px;
+    margin: 15px auto;
+    /* margin-bottom: 15px; */
+    /* background-color: black; */
+    color: rgb(51, 50, 50);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: rgb(189, 188, 188);
+    /* margin-top: 0px; */
+}
+
+.container-3-img{
+    width: 100%;
+    /* height: 500px; */
+    /* background-color: blue; */
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    margin: 0px auto;
+}
+
+
+.container-3-img-1{
+    /* background-image: url(/images/image-1.jpg); */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center
+    /* height: 100%; */
+    /* width: 300px; */
+}
+
+.container-3-most-in-demand p{
+    color: black;
+    font-size: 40px;
+    margin: 15px auto;
+    font-weight: bold;
+}
+
+
+.container-4{
+    width: 100%;
+    height: auto;
+    /* background-color: black; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.container-5{
+    margin-top: 20px;
+    width: 100%;
+    height: 100vh;
+    
+}
+
+.container-55-p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px auto;
+}
+.container-6{
+    width: 100%;
+    height: auto;
+    margin: 20px auto ;
+    /* background-color: black; */
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: space-evenly;
+}
+
+
+.footer{
+    width: 100%;
+    height: 300px;
+    background-color: whitesmoke;
+    /* color: black; */
+    display: flex;
+    justify-content: space-around   ;
+    align-items: center;
+    ;
+}
+
+.footer-2{
+    width: 100%;
+    height: 60px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
